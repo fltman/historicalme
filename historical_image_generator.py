@@ -56,6 +56,7 @@ Surprise me with creative and unexpected historical moments - not just the most 
         messages=[
             {
                 "role": "user",
+                "temperature": 0.5,
                 "content": [
                     {
                         "type": "text",
